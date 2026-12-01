@@ -21,10 +21,8 @@ repos:
         args: [--fix, --exit-non-zero-on-fix, --show-fixes]
       - id: ruff-format
 
-  # loq and pyright run from the locked environment, so pyright checks
-  # against the same fastmcp and pydantic that the tests run with.
-  # --verifytypes checks that every public symbol of the package has a
-  # known type, and the second run checks the tests in strict mode.
+  # loq and ty run from the locked environment, so ty checks against the
+  # same fastmcp and pydantic that the tests run with.
   - repo: local
     hooks:
       - id: loq
@@ -32,15 +30,9 @@ repos:
         entry: uv run loq
         language: system
         pass_filenames: false
-      - id: pyright
-        name: pyright (paperless_mcp package)
-        entry: uv run pyright --verifytypes paperless_mcp --ignoreexternal
-        language: system
-        types: [python]
-        pass_filenames: false
-      - id: pyright
-        name: pyright (source and tests)
-        entry: uv run pyright tests
+      - id: ty
+        name: ty
+        entry: uv run ty check
         language: system
         types: [python]
         pass_filenames: false
