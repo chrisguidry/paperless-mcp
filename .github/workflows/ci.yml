@@ -21,7 +21,7 @@ jobs:
       - run: uv sync --locked
       - run: uv run pytest
 
-  # The local hooks run loq and pyright from the project environment, so the
+  # The local hooks run loq and ty from the project environment, so the
   # job syncs it before prek runs.
   prek:
     name: Prek checks
