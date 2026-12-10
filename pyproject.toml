@@ -10,9 +10,9 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.15"
 dependencies = [
-    "fastmcp>=4.2.0",
-    "httpx>=0.28.1",
-    "pydantic>=2.14.3",
+    "fastmcp>=4.2.6",
+    "httpx>=0.29.0",
+    "pydantic>=2.14.4",
 ]
 
 [project.scripts]
@@ -28,13 +28,13 @@ packages = ["src/paperless_mcp"]
 dev = [
     "codespell>=2.4.3",
     "loq>=0.2.0",
-    "prek>=0.5.10",
+    "prek>=0.6.0",
     "pytest>=9.2.0",
     "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.1.0",
-    "pytest-env>=1.8.5",
+    "pytest-env>=1.8.8",
     "respx>=0.23.1",
-    "ruff>=0.17.5",
+    "ruff>=0.17.6",
     "ty>=1",
 ]
 
